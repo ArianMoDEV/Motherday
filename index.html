@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff4ef">
+<title>برای فرشته زندگی من ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500&display=swap');
+
+:root {
+--pink:#e99a9d;
+--dark:#754c50;
+--cream:#fff8f2;
+--gold:#c9a36b;
+}
+
+• { box-sizing:border-box; margin:0; padding:0; }
+
+html { scroll-behavior:smooth; }
+
+body {
+font-family:'Vazirmatn',sans-serif;
+background:var(--cream);
+color:var(--dark);
+overflow-x:hidden;
+}
+
+body::before {
+content:"";
+position:fixed;
+inset:0;
+pointer-events:none;
+z-index:10;
+opacity:.17;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.17'/%3E%3C/svg%3E");
+}
+
+.hero {
+min-height:100vh;
+display:flex;
+align-items:center;
+justify-content:center;
+text-align:center;
+padding:70px 20px;
+position:relative;
+overflow:hidden;
+background:
+radial-gradient(ellipse at 10% 15%,#f7d8d3 0%,transparent 35%),
+radial-gradient(ellipse at 90% 85%,#f5d6c6 0%,transparent 35%),
+linear-gradient(135deg,#fff9f3,#fff0ec,#fffaf4);
+}
+
+.hero::before,.hero::after {
+content:"";
+position:absolute;
+width:360px;
+height:360px;
+border:1px solid #dcb4a66b;
+border-radius:50%;
+}
+.hero::before { top:-180px;right:-100px; }
+.hero::after { bottom:-200px;left:-100px; }
+
+.hero-content {
+max-width:750px;
+position:relative;
+z-index:2;
+animation:appear 1.4s ease both;
+}
+
+.eyebrow {
+font-size:13px;
+letter-spacing:4px;
+color:#b98772;
+margin-bottom:30px;
+}
+
+.small-heart {
+color:#d9858a;
+font-size:35px;
+display:block;
+margin-bottom:22px;
+animation:heartbeat 1.7s infinite;
+}
+
+h1 {
+font-size:clamp(38px,8vw,78px);
+font-weight:800;
+line-height:1.6;
+color:#87585d;
+}
+
+h1 span {
+color:#d9878d;
+display:block;
+}
+
+.subtitle {
+font-size:clamp(15px,3vw,19px);
+line-height:2.5;
+color:#98777a;
+margin:20px auto 35px;
+max-width:550px;
+}
+
+.main-btn {
+display:inline-flex;
+align-items:center;
+justify-content:center;
+gap:12px;
+padding:15px 32px;
+background:linear-gradient(135deg,#d98c91,#bd707a);
+color:white;
+border:none;
+border-radius:50px;
+font-family:inherit;
+font-size:15px;
+cursor:pointer;
+box-shadow:0 12px 30px #ce85854a;
+transition:.3s;
+}
+
+.main-btn:hover {
+transform:translateY(-5px);
+box-shadow:0 18px 35px #ce85856b;
+}
+
+.scroll {
+position:absolute;
+bottom:28px;
+font-size:12px;
+color:#b58d83;
+animation:float 2s infinite;
+}
+
+.flower {
+position:absolute;
+font-size:clamp(25px,5vw,50px);
+opacity:.6;
+animation:float 5s ease-in-out infinite;
+}
+.f1 {top:14%;left:10%}
+.f2 {top:25%;right:9%;animation-delay:1s}
+.f3 {bottom:15%;right:13%;animation-delay:2s}
+.f4 {bottom:20%;left:8%;animation-delay:.5s}
+
+section { padding:100px 20px; }
+
+.section-title {
+text-align:center;
+font-size:clamp(27px,5vw,39px);
+margin-bottom:15px;
+color:#87585d;
+}
+
+.section-desc {
+text-align:center;
+color:#aa8585;
+font-size:14px;
+line-height:2;
+margin-bottom:50px;
+}
+
+.memory {
+background:#fffaf6;
+text-align:center;
+}
+
+.memory-card {
+max-width:750px;
+margin:auto;
+padding:55px clamp(22px,6vw,65px);
+background:white;
+border:1px solid #f0dfd7;
+border-radius:5px;
+box-shadow:0 25px 70px #98756b13;
+position:relative;
+}
+
+.memory-card::before {
+content:"❀";
+position:absolute;
+top:15px;
+right:22px;
+color:#dba3a0;
+font-size:25px;
+}
+
+.memory-card p {
+font-size:16px;
+line-height:3;
+color:#8d6a6c;
+}
+
+.memory-card .signature {
+margin-top:30px;
+color:#c17d83;
+font-size:21px;
+font-weight:700;
+}
+
+.love-section {
+background:linear-gradient(150deg,#f9e6df,#fff4ed);
+text-align:center;
+}
+
+.love-box {
+max-width:650px;
+margin:auto;
+}
+
+.big-heart {
+font-size:75px;
+display:inline-block;
+animation:heartbeat 1.6s infinite;
+margin:10px 0 25px;
+}
+
+.love-box p {
+font-size:17px;
+line-height:3;
+color:#956c70;
+}
+
+.letter-section {
+background:#fffaf6;
+text-align:center;
+}
+
+.envelope {
+width:min(340px,90vw);
+height:220px;
+margin:55px auto 25px;
+background:#e9b5b0;
+position:relative;
+cursor:pointer;
+border-radius:5px;
+box-shadow:0 20px 45px #a16f6633;
+transition:.4s;
+}
+
+.envelope:hover {transform:translateY(-8px)}
+
+.envelope::before {
+content:"";
+position:absolute;
+inset:0;
+background:#f0c5bb;
+clip-path:polygon(0 0,50% 60%,100% 0);
+z-index:2;
+transition:.6s;
+transform-origin:top;
+}
+
+.envelope.open::before {
+transform:rotateX(180deg);
+z-index:0;
+}
+
+.envelope::after {
+content:"❤️";
+position:absolute;
+top:45%;
+left:50%;
+transform:translate(-50%,-50%);
+font-size:40px;
+z-index:3;
+transition:.3s;
+}
+
+.envelope.open::after {opacity:0}
+
+.letter {
+position:absolute;
+left:7%;
+right:7%;
+bottom:5%;
+height:90%;
+background:#fffdf9;
+padding:25px 18px;
+z-index:1;
+transition:.7s;
+opacity:0;
+overflow:auto;
+}
+
+.envelope.open .letter {
+transform:translateY(-115px);
+opacity:1;
+height:210px;
+}
+
+.letter p {
+font-size:13px;
+line-height:2.5;
+color:#855c60;
+}
+
+.letter-hint {
+font-size:13px;
+color:#aa8585;
+}
+
+.footer {
+padding:55px 20px;
+background:#79575b;
+text-align:center;
+color:#fff1e9;
+}
+
+.footer .heart {font-size:27px;margin-bottom:12px}
+.footer p {font-size:13px;line-height:2.5}
+.footer strong {color:#ffd4ca}
+
+.particle {
+position:fixed;
+bottom:-30px;
+pointer-events:none;
+z-index:20;
+animation:rise linear forwards;
+}
+
+@keyframes appear {
+from {opacity:0;transform:translateY(35px)}
+to {opacity:1;transform:translateY(0)}
+}
+
+@keyframes float {
+0%,100% {transform:translateY(0)}
+50% {transform:translateY(-18px)}
+}
+
+@keyframes heartbeat {
+0%,100% {transform:scale(1)}
+50% {transform:scale(1.17)}
+}
+
+@keyframes rise {
+to {transform:translateY(-110vh) rotate(360deg);opacity:0}
+}
+
+@media(max-width:600px) {
+section {padding:75px 18px}
+.memory-card {padding:45px 22px}
+.memory-card p,.love-box p {font-size:14px}
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+<span class="flower f1">🌸</span>
+<span class="flower f2">🌷</span>
+<span class="flower f3">🌺</span>
+<span class="flower f4">🌼</span>
+
+<div class="hero-content">
+<div class="eyebrow">A SPECIAL DAY FOR SOMEONE SPECIAL</div>
+<span class="small-heart">♡</span>
+
+<h1>
+برای زیباترین
+<span>فرشته زندگی‌ام</span>
+</h1>
+
+<p class="subtitle">
+بعضی آدم‌ها خودِ عشق‌اند...
+و تو قشنگ‌ترین تعریف عشقی که من می‌شناسمی.
+</p>
+
+<button class="main-btn" onclick="goToLetter()">
+یک سورپرایز برای تو ❤️
+</button>
+</div>
+
+<div class="scroll">برای دیدن هدیه‌ات اسکرول کن ↓</div>
+</header>
+
+<section class="memory">
+<h2 class="section-title">مادر یعنی... ❤️</h2>
+<p class="section-desc">قشنگ‌ترین کلمه‌ای که در تمام دنیا وجود دارد</p>
+
+<div class="memory-card">
+<p>
+مادر یعنی آرامش بعد از تمام خستگی‌ها...
+<br>
+یعنی دستی که حتی وقتی بزرگ می‌شوی،
+هنوز امن‌ترین جای دنیاست.
+<br>
+یعنی کسی که قبل از آنکه چیزی بگویی،
+از نگاهت همه‌چیز را می‌فهمد.
+<br>
+یعنی عشقی که هیچ فاصله‌ای،
+هیچ زمان و هیچ اتفاقی نمی‌تواند از بین ببرد.
+<br>
+مادر یعنی تو...
+</p>
+<div class="signature">دوستت دارم، بی‌نهایت ♡</div>
+</div>
+</section>
+
+<section class="love-section">
+<div class="love-box">
+<h2 class="section-title">یک حقیقت کوچک...</h2>
+<div class="big-heart">❤️</div>
+<p>
+شاید نتوانم تمام زحمت‌هایت را جبران کنم،
+شاید نتوانم به اندازه تمام محبت‌هایت
+دوستت داشته باشم...
+<br>
+اما همیشه می‌خواهم بدانی که
+وجودت بزرگ‌ترین نعمت زندگی من است.
+<br>
+آرزو می‌کنم همیشه بخندی،
+همیشه سالم باشی و همیشه کنارم بمانی.
+</p>
+</div>
+</section>
+
+<section class="letter-section" id="letterSection">
+<h2 class="section-title">یک نامه فقط برای تو</h2>
+<p class="section-desc">این نامه را باز کن؛ حرف‌هایی از ته قلبم دارم...</p>
+
+<div class="envelope" id="envelope" onclick="openLetter()">
+<div class="letter">
+<p>
+مامان عزیزم...
+<br>
+اگر هزار بار دیگر هم به دنیا بیایم،
+باز هم آرزو می‌کنم فرزند تو باشم.
+<br>
+ممنونم که همیشه پناه من بودی.
+<br>
+روزت مبارک، قشنگ‌ترین آدم زندگی من!
+❤️
+</p>
+</div>
+</div>
+
+<p class="letter-hint" id="hint">برای باز کردن نامه کلیک کن ♡</p>
+</section>
+
+<footer class="footer">
+<div class="heart">♥</div>
+<p>
+تقدیم به کسی که تمام دنیای من است
+<br>
+<strong>روز مادر مبارک مامان جانم</strong>
+<br>
+با تمام عشق دنیا... ❤️
+</p>
+</footer>
+
+<script>
+function goToLetter() {
+document.getElementById('letterSection').scrollIntoView({
+behavior:'smooth'
+});
+setTimeout(openLetter,800);
+}
+
+function openLetter() {
+const envelope=document.getElementById('envelope');
+envelope.classList.toggle('open');
+
+document.getElementById('hint').textContent =
+envelope.classList.contains('open')
+? 'این نامه برای تو نوشته شده، با عشق ❤️'
+: 'برای باز کردن نامه کلیک کن ♡';
+}
+
+const symbols=['♡','♥','🌸','🌷','✨'];
+
+function createParticle() {
+const p=document.createElement('span');
+p.className='particle';
+p.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+
+p.style.left=Math.random()*100+'vw';
+p.style.fontSize=(12+Math.random()*22)+'px';
+p.style.color=['#d98c91','#e5b3a5','#c99a9a'][Math.floor(Math.random()*3)];
+p.style.animationDuration=(5+Math.random()*6)+'s';
+
+document.body.appendChild(p);
+setTimeout(()=>p.remove(),11000);
+}
+
+setInterval(createParticle,700);
+</script>
+
+</body>
+</html>
